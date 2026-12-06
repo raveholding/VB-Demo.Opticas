@@ -43,3 +43,7 @@ Armazones recetados (rectangular, redondo, clásico, ojo de gato, hexagonal, al 
 Todo dato es de ejemplo (precios, stock, pacientes, recetas). La medida de DP con tarjeta y los cálculos del taller son **orientativos**: el óptico confirma DP y altura con el paciente. El pago con Mercado Pago, WhatsApp y los envíos son simulados. Probado en Chrome (compu y celular emulado, cámara simulada); no se probó en Safari ni en celulares físicos. Finanzas y Contabilidad no se muestran (como en todas las demos).
 
 Desarrollado por VINCULAR BUSINESS · (387) 4484132 · vincularbusiness@gmail.com
+
+## V27.64 · estética final de Vincular Business (06/12/2026)
+- Negro y naranja como el resto de las demos; Configuración por secciones con **Funciones** que se prenden y apagan. Plan VB Pro (sistema personalizado al rubro). No cambia ninguna función.
+- Se aplica con `python3 <AlmacenRAVE>/tools/demos/vb_final.py pro index.html` (idempotente).
