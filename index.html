@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Óptica Demo · Demo</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23242220'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23c9963e' font-family='Georgia,serif' font-weight='700'%3ER%3C/text%3E%3C/svg%3E">
-<script>window.RAVE_BUILD={"ver": "2026-12-21 01:30 UTC", "variant": "demo", "db": "vb-demo-vb-demo-opticas-v2", "publicUrl": "https://raveholding.github.io/VB-Demo.Opticas/", "profile": "kini", "capas": ["optica", "moda"]};window.RAVE_CLOUD={"url": "", "key": "", "slug": ""};(function(){/* V27.6 · Cada demo guarda lo suyo: todas comparten raveholding.github.io y sin esto se mezclan datos entre demos (y con un sistema real abierto en el mismo navegador). */var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||window.__vbNS)return;var ns=window.__vbNS=B.db+'|';try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,P=function(st,x){x=String(x);return st===window.localStorage&&x.indexOf(ns)!==0?ns+x:x};S.getItem=function(x){return g.call(this,P(this,x))};S.setItem=function(x,v){return s.call(this,P(this,x),v)};S.removeItem=function(x){return r.call(this,P(this,x))};}catch(e){}try{var I=window.indexedDB,o=I.open.bind(I),d=I.deleteDatabase.bind(I),N=function(n){n=String(n);return n===B.db||n.indexOf(ns)===0?n:ns+n};I.open=function(n,v){return v===undefined?o(N(n)):o(N(n),v)};I.deleteDatabase=function(n){return d(N(n))};}catch(e){}try{var BC=window.BroadcastChannel;if(BC){var W=function(n){return new BC(ns+n)};W.prototype=BC.prototype;window.BroadcastChannel=W;}}catch(e){}})();(function(){/* V27.6 · Reiniciar demo: borra SÓLO lo de esta demo (sus datos del navegador, su base y la de tarjetas) y recarga con los ejemplos frescos, fechados hoy. */
+<script>window.RAVE_BUILD={"ver": "2026-12-21 13:43 UTC", "variant": "demo", "db": "vb-demo-vb-demo-opticas-v2", "publicUrl": "https://raveholding.github.io/VB-Demo.Opticas/", "profile": "kini", "capas": ["optica", "moda"]};window.RAVE_CLOUD={"url": "", "key": "", "slug": ""};(function(){/* V27.6 · Cada demo guarda lo suyo: todas comparten raveholding.github.io y sin esto se mezclan datos entre demos (y con un sistema real abierto en el mismo navegador). */var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||window.__vbNS)return;var ns=window.__vbNS=B.db+'|';try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,P=function(st,x){x=String(x);return st===window.localStorage&&x.indexOf(ns)!==0?ns+x:x};S.getItem=function(x){return g.call(this,P(this,x))};S.setItem=function(x,v){return s.call(this,P(this,x),v)};S.removeItem=function(x){return r.call(this,P(this,x))};}catch(e){}try{var I=window.indexedDB,o=I.open.bind(I),d=I.deleteDatabase.bind(I),N=function(n){n=String(n);return n===B.db||n.indexOf(ns)===0?n:ns+n};I.open=function(n,v){return v===undefined?o(N(n)):o(N(n),v)};I.deleteDatabase=function(n){return d(N(n))};}catch(e){}try{var BC=window.BroadcastChannel;if(BC){var W=function(n){return new BC(ns+n)};W.prototype=BC.prototype;window.BroadcastChannel=W;}}catch(e){}})();(function(){/* V27.6 · Reiniciar demo: borra SÓLO lo de esta demo (sus datos del navegador, su base y la de tarjetas) y recarga con los ejemplos frescos, fechados hoy. */
 var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||window.vbDemoReset)return;var ns=B.db+'|';
 window.vbDemoReset=function(sinPreguntar){
  var go=function(){try{var ks=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf(ns)===0)ks.push(k);}ks.forEach(function(k){localStorage.removeItem(k);});}catch(e){}
@@ -28,6 +28,8 @@ var poner=function(){if(!document.getElementById('vb-rst-css')){var st=document.
  var box=document.querySelector('#login .lbox')||((document.getElementById('lp')||document.getElementById('pin')||{}).parentElement);if(box&&box.nodeType===1&&!box.querySelector('.vb-rst-login')){var w=document.createElement('div');w.className='vb-rst-login';w.innerHTML='<button type="button" class="vb-rst">↺ Reiniciar demo (dejarla como nueva)</button>';w.firstChild.onclick=function(){window.vbDemoReset();};var ref=[].slice.call(box.querySelectorAll('p')).find(function(p){return /Olvidaste/.test(p.textContent);});if(ref)ref.parentElement.insertBefore(w,ref.nextSibling);else box.appendChild(w);}};
 var mo=new MutationObserver(function(){poner();});var arr=function(){poner();mo.observe(document.body,{childList:true,subtree:true});};
 if(document.body)arr();else document.addEventListener('DOMContentLoaded',arr);})();(function(){/* V27.11 · demo siempre al día: si se publicó una versión nueva, se borran SÓLO los datos de esta demo guardados en el navegador y arranca con los ejemplos de la versión nueva */var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||!window.__vbNS)return;var ns=window.__vbNS,k='__build',cur=String(B.ver||'');try{if(localStorage.getItem(k)===cur)return;var ks=[];for(var i=0;i<localStorage.length;i++){var x=localStorage.key(i);if(x&&x.indexOf(ns)===0)ks.push(x);}ks.forEach(function(x){localStorage.removeItem(x);});try{sessionStorage.clear();}catch(e){}try{indexedDB.deleteDatabase(B.db);indexedDB.deleteDatabase('rave-card');}catch(e){}localStorage.setItem(k,cur);}catch(e){}})();window.RAVE_DEMO={"nombre": "Óptica Demo", "slogan": "Anteojos, cristales, contacto y probador virtual · demo de Vincular Business", "canal": "min", "mods": ["pos_hold", "price_hist", "labels", "hr_vales"], "plan": "pro", "pantallas": [], "catalogo": "optica", "fijo": true, "cli": false, "rubro": ""};</script>
+<script>(function(){try{var V="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#242220'/><path d='M15 16h9l8 22 8-22h9L37 48h-10z' fill='#FF841A'/></svg>");[].forEach.call(document.querySelectorAll('link[rel~="icon"]'),function(l){l.href=V;});}catch(e){}
+try{if(/^#(acceso|panel)/.test(location.hash)&&!/[?&]rubro=/.test(location.search)&&window.name!=='vb2-tienda')return;var s=document.createElement('style');s.id='vb2-tapa-css';s.textContent='#vb2-tapa{position:fixed;inset:0;z-index:2147483646;background:#0b0b0d;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#f4f1ea;font:600 15px Inter,system-ui,sans-serif;transition:opacity .25s}#vb2-tapa i{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:#FF841A;animation:vb2g .8s linear infinite}@keyframes vb2g{to{transform:rotate(360deg)}}';document.head.appendChild(s);var t=document.createElement('div');t.id='vb2-tapa';t.innerHTML='<i></i><span>Abriendo la demo…</span>';document.documentElement.appendChild(t);setTimeout(function(){var x=document.getElementById('vb2-tapa');if(x)x.remove();},9000);}catch(e){}})();</script>
 <style>
 :root{--ink:#242220;--gold:#3A9BE0;--gold2:#1F7FBF;--bg:#f6f3ee;--card:#fff;--line:#e6e0d6;--mut:#6d675f;--red:#c0392b;--redbg:#fdecea;--ok:#1e7a46;--okbg:#e6f4ec;--warnbg:#fff4dc;--r:16px}
 *{box-sizing:border-box}
@@ -1912,7 +1914,7 @@ function invQueryParse(q){const out={words:[],min:null,max:null,eq:[]};
    Con presentaciones mayoristas también encuentra por su precio por unidad o por bulto. */
 function prodPrices(p){const L=[(+p.price||0)];(Array.isArray(p.pres)?p.pres:[]).forEach(k=>{if(k&&k.unit>0){L.push(+k.unit);if(k.qty>0)L.push(Math.round(k.unit*k.qty));}});return L.map(c=>c/100);}
 function prodMatch(p,Q){const pr=(+p.price||0)/100;const r=rub(p.rubro);const pres=Array.isArray(p.pres)?p.pres:[];
- const hay=foldTxt([p.name,p.sub,p.group,p.grupo,p.barcode,p.plu,r&&r.name].concat(pres.map(k=>[typeof wsLvName==='function'?wsLvName(k.lv):'',k.barcode].join(' '))).filter(Boolean).join(' '));
+ const hay=foldTxt([p.name,p.sub,p.group,p.grupo,p.barcode,p.plu,r&&r.name,p.cod,p.alt,p.compat].concat(pres.map(k=>[typeof wsLvName==='function'?wsLvName(k.lv):'',k.barcode].join(' '))).filter(Boolean).join(' '));
  if(Q.min!=null&&pr<Q.min-0.001)return false;if(Q.max!=null&&pr>Q.max+0.001)return false;
  if(!Q.words.every(w=>hay.includes(w)))return false;
  if(!Q.eq.length)return true;const PR=prodPrices(p);
@@ -3899,7 +3901,7 @@ function ownChan(a){const o={minorista:{n:0,t:0},mayorista:{n:0,t:0}};
 function ownCats(a){return S.rubros.filter(r=>r.kind==='rubro'||r.kind==='archivado').map(r=>({name:r.name,sold:(a.rub[r.id]||{}).sold||0,profit:(a.rub[r.id]||{}).profit||0})).filter(x=>x.sold>0).sort((x,y)=>y.sold-x.sold);}
 function ownerTablesHTML(a){const ch=ownChan(a),cv=can('view_cost');const cats=ownCats(a);
  return`<h3>Ventas del turno</h3><div class="tw"><table><thead><tr><th>Canal</th><th class="r">Ventas</th><th class="r">Importe</th></tr></thead><tbody>
- ${(typeof wsOnly==='function'&&wsOnly())?'':`<tr><td>Minorista</td><td class="r">${ch.minorista.n}</td><td class="r">${money(ch.minorista.t)}</td></tr>
+ ${(typeof wsOn!=='function'||!wsOn()||wsOnly())?'':`<tr><td>Minorista</td><td class="r">${ch.minorista.n}</td><td class="r">${money(ch.minorista.t)}</td></tr>
  <tr><td>Mayorista</td><td class="r">${ch.mayorista.n}</td><td class="r">${money(ch.mayorista.t)}</td></tr>`}
  <tr><td><b>Total</b></td><td class="r"><b>${a.count}</b></td><td class="r"><b>${money(a.total)}</b></td></tr></tbody></table></div>
  <h3 style="margin-top:1rem">Por medio de pago</h3><div class="tw"><table><thead><tr><th>Medio</th><th class="r">Cobros</th><th class="r">Importe</th><th class="r">Comisión</th></tr></thead><tbody>
@@ -3916,7 +3918,7 @@ function ownerTablesHTML(a){const ch=ownChan(a),cv=can('view_cost');const cats=o
 function buildReportOwner(a,dayKey,who,inp){const L=[];const P=(t,cls)=>L.push({t,cls:cls||''});const ch=ownChan(a);
  P(dmy(dayKey)+' '+DIAS[dowOfKey(dayKey)]+' cerró '+who,'h');P('');
  P('VENTAS TOTAL : '+money(a.total)+' ('+a.count+' venta'+(a.count===1?'':'s')+')','h');
- if(!(typeof wsOnly==='function'&&wsOnly())){P('  Minorista : '+money(ch.minorista.t)+' ('+ch.minorista.n+')');P('  Mayorista : '+money(ch.mayorista.t)+' ('+ch.mayorista.n+')');}P('');
+ if(typeof wsOn==='function'&&wsOn()&&!wsOnly()){P('  Minorista : '+money(ch.minorista.t)+' ('+ch.minorista.n+')');P('  Mayorista : '+money(ch.mayorista.t)+' ('+ch.mayorista.n+')');}P('');
  Object.keys(a.byMethod).filter(m=>m!=='fiado').forEach(m=>{const x=a.byMethod[m];P((MET[m]||m)+' '+money(x.gross)+(x.n>1?' ('+x.n+')':''));if(x.fee>0)P('  comisión - '+money(x.fee)+' · neto '+money(x.gross-x.fee));});
  P('COBRADO REAL (dinero que entró) : '+money(a.cobrado),'h');
  if(a.aCtaCte>0)P('A CUENTA CORRIENTE (deuda de clientes, NO entró a caja) : '+money(a.aCtaCte),'w');
@@ -4237,17 +4239,19 @@ function demoDistriSeed(){if(!window.RAVE_DEMO||!giOn('orders')||S.cfg.distriSee
  try{
   if(!S.roles.preventista)S.roles.preventista=['presale','orders','sell','customers'];
   if(!S.users.some(u=>u.role==='preventista'))S.users.push({id:'u-prev',name:'Lucas (preventista)',role:'preventista',pin:'5555',active:true});
-  const Z=['Centro','Zona Norte','Zona Sur'],LL=[[-24.7883,-65.4106],[-24.7701,-65.4093],[-24.8052,-65.4201]],DIAS=[[1,4],[2,5],[3,6]];
-  const N=[['Despensa San Cayetano','27301112225','Av. Belgrano 1450',0,1500000,15],['Kiosco La Terminal','20334445551','Av. Hipólito Yrigoyen 200',0,800000,7],['Autoservicio El Tunal','30715556665','Av. Bolivia 4100',1,4000000,30],
+  /* V27.84 · un sistema de cliente armado desde la fuente (capa distcli) trae su propia cartera de ejemplo con window.VB_DISTRI_DEMO {Z,LL,N,G,loc,prov,origen} */
+  const DX=window.VB_DISTRI_DEMO||{};
+  const Z=DX.Z||['Centro','Zona Norte','Zona Sur'],LL=DX.LL||[[-24.7883,-65.4106],[-24.7701,-65.4093],[-24.8052,-65.4201]],DIAS=[[1,4],[2,5],[3,6]];
+  const N=DX.N||[['Despensa San Cayetano','27301112225','Av. Belgrano 1450',0,1500000,15],['Kiosco La Terminal','20334445551','Av. Hipólito Yrigoyen 200',0,800000,7],['Autoservicio El Tunal','30715556665','Av. Bolivia 4100',1,4000000,30],
    ['Almacén Los Pinos','27389990006','Pasaje Los Pinos 120',1,1000000,15],['Minimercado Tres Cerritos','30716667770','Los Ceibos 55',1,2500000,30],['Despensa Don Julio','20298887771','Av. Tavella 3300',2,1200000,15],
    ['Kiosco Universitario','27412223336','Av. Bolivia 5150',2,600000,7],['Bar El Patio','30717778886','Caseros 980',0,900000,15]];
   N.forEach(([n,cuit,dir,z,lim,term],i)=>{if(!arcaCuitOk(cuit)||S.customers.some(c=>c.taxid===cuit))return;
    S.customers.push({id:'dc'+i,num:100+i,name:n,last:'',birth:'',wa:'+5493874'+String(600000+i*137),dni:'',cards:[],cardSecrets:{},origin:'ejemplo',consent:{club:false,comm:true,analytics:false,version:'v1-2026-demo',ts:t0-40*DAY},ts:t0-40*DAY,
-    status:'activo',limit:lim*100,secret:'dc-ej-'+i+'-0000000000',notes:'',channel:'mayorista',taxid:cuit,term,zone:Z[z],seller:'u-prev',addr:dir+', Salta',example:true,
-    prov:'Salta',loc:'Salta',pv:{zona:Z[z],dias:DIAS[i%3],seller:'u-prev',ord:i,lat:LL[z][0]+((i*37)%9-4)*0.002,lng:LL[z][1]+((i*53)%9-4)*0.002}});});
+    status:'activo',limit:lim*100,secret:'dc-ej-'+i+'-0000000000',notes:'',channel:'mayorista',taxid:cuit,term,zone:Z[z],seller:'u-prev',addr:dir+', '+(DX.loc||'Salta'),example:true,
+    prov:DX.prov||'Salta',loc:DX.loc||'Salta',pv:{zona:Z[z],dias:DIAS[i%3],seller:'u-prev',ord:i,lat:LL[z][0]+((i*37)%9-4)*0.002,lng:LL[z][1]+((i*53)%9-4)*0.002}});});
   /* V27.83 · clientes del interior y de otras provincias (ejemplo) para probar el filtro por provincia y localidad */
-  [['Ferretería del Norte (ejemplo)','20301234563','Av. San Martín 450','Salta','San Ramón de la Nueva Orán'],['Repuestos Tartagal (ejemplo)','30718889991','Rivadavia 120','Salta','Tartagal'],
-   ['Distribuidora Andina (ejemplo)','30719990009','Belgrano 900','Jujuy','San Salvador de Jujuy'],['Membranas del Valle (ejemplo)','20335556667','Av. Mate de Luna 2100','Tucumán','San Miguel de Tucumán']].forEach(([n,cuit,dir,pr,lc],i)=>{
+  (DX.G||[['Ferretería del Norte (ejemplo)','20301234563','Av. San Martín 450','Salta','San Ramón de la Nueva Orán'],['Repuestos Tartagal (ejemplo)','30718889991','Rivadavia 120','Salta','Tartagal'],
+   ['Distribuidora Andina (ejemplo)','30719990009','Belgrano 900','Jujuy','San Salvador de Jujuy'],['Membranas del Valle (ejemplo)','20335556667','Av. Mate de Luna 2100','Tucumán','San Miguel de Tucumán']]).forEach(([n,cuit,dir,pr,lc],i)=>{
    if(!arcaCuitOk(cuit)||S.customers.some(c=>c.taxid===cuit))return;
    S.customers.push({id:'dg'+i,num:120+i,name:n,last:'',birth:'',wa:'+5493874'+String(700000+i*211),dni:'',cards:[],cardSecrets:{},origin:'ejemplo',consent:{club:false,comm:true,analytics:false,version:'v1-2026-demo',ts:t0-20*DAY},ts:t0-20*DAY,
     status:'activo',limit:200000000,secret:'dg-ej-'+i+'-0000000000',notes:'Cliente del interior (ejemplo)',channel:'mayorista',taxid:cuit,term:30,zone:'Interior',seller:'u-prev',addr:dir+', '+lc,prov:pr,loc:lc,example:true,
@@ -4266,12 +4270,12 @@ function demoDistriSeed(){if(!window.RAVE_DEMO||!giOn('orders')||S.cfg.distriSee
   const ruta=pvRoute('',new Date(t0).getDay());ruta.slice(0,3).forEach((c,i)=>pvVisit(c.id,['Compró','Tiene stock','Cerrado'][i],['Pedido cargado','Vuelve en la próxima visita',''][i]));
   S.customers.filter(c=>debtOf(c.id)>200000).slice(0,2).forEach((c,i)=>pvCobro(c.id,Math.min(debtOf(c.id),[5000000,3000000][i]),i?'transferencia':'efectivo',i?'TRF 4512':''));
   user=adm;
-  if(typeof repCfg==='function'){const rc=repCfg();rc.on=true;rc.origen={lat:-24.7859,lng:-65.4117,dir:'Depósito · Av. Ex Combatientes de Malvinas 3900, Salta (ejemplo)'};
-   rc.zonas=[{id:'rz1',nombre:'Centro',tarifa:0,minimo:0,eta:'2 a 4 h',radio:3,activo:true},{id:'rz2',nombre:'Zona Norte',tarifa:0,minimo:0,eta:'en el día',radio:6,activo:true},{id:'rz3',nombre:'Zona Sur',tarifa:0,minimo:0,eta:'en el día',radio:6,activo:true}];
+  if(typeof repCfg==='function'){const rc=repCfg();rc.on=true;rc.origen=DX.origen||{lat:-24.7859,lng:-65.4117,dir:'Depósito · Av. Ex Combatientes de Malvinas 3900, Salta (ejemplo)'};
+   rc.zonas=[{id:'rz1',nombre:Z[0],tarifa:0,minimo:0,eta:'2 a 4 h',radio:3,activo:true},{id:'rz2',nombre:Z[1],tarifa:0,minimo:0,eta:'en el día',radio:6,activo:true},{id:'rz3',nombre:Z[2],tarifa:0,minimo:0,eta:'en el día',radio:6,activo:true}];
    rc.reps=[{id:'rr1',nombre:'Martín (camioneta)',tel:'3874001001',veh:'Camioneta',cap:12,kg:900,m3:4,fijo:0,pct:0,login:(S.users.find(u=>u.role==='repartidor')||{}).id||'',activo:true},{id:'rr2',nombre:'Diego (moto)',tel:'3874001002',veh:'Moto con baúl',cap:6,kg:60,m3:0.15,fijo:0,pct:0,login:'',activo:true}];
    const env=[];['dc0','dc2','dc3','dc5','dc6','dc4'].forEach((cid,i)=>{const c=custById(cid);if(!c||!c.pv)return;const zi=Math.max(0,Z.indexOf(c.pv.zona));
     const items=[0,1,2].slice(0,1+i%3).map(k=>{const p=prod(pid(i*3+k));const q=6*(1+(i+k)%3);return{pid:p.id,name:pfull(p),rubro:p.rubro,qty:q,price:p.price,cost:p.cost||0,unit:p.unit||'u'};});
-    const e=repNuevo({orig:i%2?'pos':'menu',cli:{nombre:c.name,tel:c.wa,dir:c.addr,loc:'Salta',ref:'',lat:c.pv.lat,lng:c.pv.lng,custId:c.id},zona:['rz1','rz2','rz3'][zi],tarifa:0,items,total:items.reduce((a,x)=>a+x.price*x.qty,0),cobro:{modo:i%2?'pagado':'efectivo',abona:0},nota:''});
+    const e=repNuevo({orig:i%2?'pos':'menu',cli:{nombre:c.name,tel:c.wa,dir:c.addr,loc:c.loc||'Salta',ref:'',lat:c.pv.lat,lng:c.pv.lng,custId:c.id},zona:['rz1','rz2','rz3'][zi],tarifa:0,items,total:items.reduce((a,x)=>a+x.price*x.qty,0),cobro:{modo:i%2?'pagado':'efectivo',abona:0},nota:''});
     e.ts=t0-(6-i)*H;env.push(e);});
    if(env.length>=6){repSetEst(env[0],'preparando');['listo'].forEach(s=>{repSetEst(env[1],s);repSetEst(env[2],s);repSetEst(env[3],s);});repSetEst(env[5],'entregado');
     const ids=[env[1].id,env[2].id];const r={id:uid(),n:repRutaNum(),ts:t0,rep:'rr1',repNom:'Martín (camioneta)',envios:ids,estado:'armada',cambio:0,km:repKm(ids),via:'cálculo propio (gratis)',url:repMapsUrl(ids),user:adm.name};
@@ -5253,11 +5257,11 @@ let custStatsMemo=null;function custStats(){const k=(S.sales||[]).length+'|'+((S
  const m={};(S.sales||[]).forEach(s=>{if(!s.cust||s.status!=='ok')return;const o=m[s.cust]||(m[s.cust]={n:0,tot:0,last:0});o.n++;o.tot+=+s.total||0;if(s.ts>o.last)o.last=s.ts;});custStatsMemo={k,m};return m;}
 function custSince(c){return +c.ts||+(c.consent&&c.consent.ts)||0;}
 function custRow(c){const st=stampsOf(c.id),mb=memberActive(c),dt=debtOf(c.id);const cs=custStats()[c.id]||{n:0,tot:0,last:0};const al=custSince(c);const ds=cs.last?Math.floor((now()-cs.last)/864e5):null;
- return `<tr><td>${pad4(c.num)}</td><td><b>${esc(custFull(c))}</b>${c.status==='baja'?' <span class="tag bad">baja</span>':''}${c.origin==='ejemplo'?' <span class="tag sim">ej.</span>':''}${ownerMode()&&!(typeof wsOnly==='function'&&wsOnly())?(c.channel==='mayorista'?' <span class="tag ok">mayorista</span>':' <span class="tag">minorista</span>'):''}</td><td>${esc(c.wa)}</td>${typeof geoTxt==='function'?`<td class="sm">${esc(geoTxt(c.prov))}</td><td class="sm">${esc(geoTxt(c.loc))}</td>`:''}<td>${esc(birthTxt(c.birth))}</td><td class="sm" ${al?`data-sv="${al}"`:''}>${al?esc(fmtDT(al)):'—'}</td><td class="sm" ${cs.last?`data-sv="${cs.last}"`:''}>${cs.last?esc(fmtDT(cs.last))+'<br><span class="mut">'+(ds===0?'hoy':'hace '+ds+' día'+(ds===1?'':'s'))+'</span>':'<span class="mut" title="Sin compras registradas">—</span>'}</td><td class="sm r" ${cs.n?`data-sv="${cs.tot}"`:''}>${cs.n?cs.n+' · '+money(cs.tot):'—'}</td><td class="sm">${esc(c.origin)}<br>${c.consent.comm?'<span class="tag ok">promos sí</span>':'<span class="tag">promos no</span>'}</td><td>${Math.min(st,S.loyalty.goal)}/${S.loyalty.goal}${st>=S.loyalty.goal?' 🎁':''}</td><td class="sm">${mb?'⭐ '+esc(mb.name)+'<br>hasta '+esc(mb.until):'—'}</td>${typeof fidCustCells==='function'?fidCustCells(c):''}<td class="r">${c.limit?`${money(dt)}<br><span class="sm mut">de ${money(c.limit)}</span>`:'<span class="mut sm">sin crédito</span>'}</td><td class="r"><button class="btn sm" data-act="cuEdit" data-id="${c.id}">Ficha</button></td></tr>`;}
+ return `<tr><td>${pad4(c.num)}</td><td><b>${esc(custFull(c))}</b>${c.status==='baja'?' <span class="tag bad">baja</span>':''}${c.origin==='ejemplo'?' <span class="tag sim">ej.</span>':''}${ownerMode()&&typeof wsOn==='function'&&wsOn()&&!wsOnly()?(c.channel==='mayorista'?' <span class="tag ok">mayorista</span>':' <span class="tag">minorista</span>'):''}</td><td>${esc(c.wa)}</td>${typeof geoTxt==='function'?`<td class="sm">${esc(geoTxt(c.prov))}</td><td class="sm">${esc(geoTxt(c.loc))}</td>`:''}<td>${esc(birthTxt(c.birth))}</td><td class="sm" ${al?`data-sv="${al}"`:''}>${al?esc(fmtDT(al)):'—'}</td><td class="sm" ${cs.last?`data-sv="${cs.last}"`:''}>${cs.last?esc(fmtDT(cs.last))+'<br><span class="mut">'+(ds===0?'hoy':'hace '+ds+' día'+(ds===1?'':'s'))+'</span>':'<span class="mut" title="Sin compras registradas">—</span>'}</td><td class="sm r" ${cs.n?`data-sv="${cs.tot}"`:''}>${cs.n?cs.n+' · '+money(cs.tot):'—'}</td><td class="sm">${esc(c.origin)}<br>${c.consent.comm?'<span class="tag ok">promos sí</span>':'<span class="tag">promos no</span>'}</td><td>${Math.min(st,S.loyalty.goal)}/${S.loyalty.goal}${st>=S.loyalty.goal?' 🎁':''}</td><td class="sm">${mb?'⭐ '+esc(mb.name)+'<br>hasta '+esc(mb.until):'—'}</td>${typeof fidCustCells==='function'?fidCustCells(c):''}<td class="r">${c.limit?`${money(dt)}<br><span class="sm mut">de ${money(c.limit)}</span>`:'<span class="mut sm">sin crédito</span>'}</td><td class="r"><button class="btn sm" data-act="cuEdit" data-id="${c.id}">Ficha</button></td></tr>`;}
 reg('clientes','Clientes','users','customers',()=>{const q=cuF.q.toLowerCase();const L=S.customers.filter(c=>!c.elim).filter(c=>!q||custFull(c).toLowerCase().includes(q)||c.wa.includes(q.replace(/\D/g,'')||'zzz')||pad4(c.num)===q||(c.dni&&normDni(q).length>=6&&normDni(c.dni)===normDni(q)));
  const sub=S.customers.filter(hasComm).length;const deuda=S.customers.reduce((a,c)=>a+Math.max(0,debtOf(c.id)),0);
  return `<div class="row"><h1 class="sp">${ownerMode()?'Clientes':'Clientes del Club Óptica Demo'}</h1>${expBar('clientes')}<button class="btn" data-act="cuCamp">Campaña WhatsApp</button><button class="btn gold" data-act="cuEdit" data-id="">+ Cliente</button></div>
- <div class="grid g4"><div class="card kpi"><b>${S.customers.filter(c=>c.status!=='baja').length}</b><span>${ownerMode()?((typeof wsOnly==='function'&&wsOnly())?'Clientes activos':'Clientes activos ('+S.customers.filter(c=>c.status!=='baja'&&c.channel==='mayorista').length+' mayoristas)'):'Socios activos'}</span></div><div class="card kpi"><b>${sub}</b><span>Aceptaron promociones (se les puede escribir)</span></div><div class="card kpi"><b>${S.members.filter(m=>m.status==='activa'&&m.to>now()).length}</b><span>Membresías vigentes</span></div><div class="card kpi"><b>${money(deuda)}</b><span>Deuda total en cuenta corriente</span></div></div>
+ <div class="grid g4"><div class="card kpi"><b>${S.customers.filter(c=>c.status!=='baja').length}</b><span>${ownerMode()?((typeof wsOn!=='function'||!wsOn()||wsOnly())?'Clientes activos':'Clientes activos ('+S.customers.filter(c=>c.status!=='baja'&&c.channel==='mayorista').length+' mayoristas)'):'Socios activos'}</span></div><div class="card kpi"><b>${sub}</b><span>Aceptaron promociones (se les puede escribir)</span></div><div class="card kpi"><b>${S.members.filter(m=>m.status==='activa'&&m.to>now()).length}</b><span>Membresías vigentes</span></div><div class="card kpi"><b>${money(deuda)}</b><span>Deuda total en cuenta corriente</span></div></div>
  <div class="card" style="margin-top:1rem"><input id="cuq" placeholder="Buscar por nombre, WhatsApp, DNI o N.º de socio…" value="${esc(cuF.q)}" style="max-width:360px"><div class="tw"><table><thead><tr><th>N.º</th><th>Cliente</th><th>WhatsApp</th>${typeof geoTxt==='function'?'<th data-vbt-cat>Provincia</th><th data-vbt-cat data-vbt-dep="Provincia">Localidad</th>':''}<th>Cumple</th><th>Alta (registro)</th><th>Última compra</th><th class="r">Compras</th><th>Origen · consentimiento</th><th>Sellos</th><th>Membresía</th>${typeof fidCustHeads==='function'?fidCustHeads():''}<th class="r">Cta. cte.</th><th></th></tr></thead><tbody>${L.map(custRow).join('')||'<tr><td colspan="14" class="mut">Sin clientes.</td></tr>'}</tbody></table></div>
  <p class="sm mut">Datos personales (Ley 25.326 [VERIFICAR]): sin consentimiento de promociones el cliente queda excluido de campañas. La baja anonimiza los datos y conserva el historial contable.</p></div>`;},
  ()=>{const i=$('#cuq');if(i)i.addEventListener('input',e=>{cuF.q=e.target.value;const p=e.target.selectionStart;rerender();const n=$('#cuq');n.focus();n.setSelectionRange(p,p);});});
@@ -7591,7 +7595,7 @@ const geoTxt=v=>v?String(v):GEO_SD;
 /* localidades ya cargadas (de una provincia, o todas): sugerencias del campo y para no duplicar «Oran» y «Orán» */
 function geoLocs(prov){const m=new Map();(S.customers||[]).forEach(c=>{if(c.elim||!c.loc)return;if(prov&&c.prov!==prov)return;const k=geoN(c.loc);if(!m.has(k))m.set(k,c.loc);});return [...m.values()].sort((a,b)=>a.localeCompare(b,'es'));}
 function locCanon(s,prov){const t=String(s??'').replace(/[<>]/g,'').replace(/\s+/g,' ').trim().slice(0,40);if(!t)return '';const k=geoN(t);const tc=t===t.toLowerCase()?t.replace(/(^|\s)(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()):t;const ex=geoLocs(prov).find(x=>geoN(x)===k)||geoLocs('').find(x=>geoN(x)===k);return ex||tc;}
-function geoFieldsHTML(c){const pv=c&&c.prov||'',lc=c&&c.loc||'';
+function geoFieldsHTML(c){const pv=c?(c.prov||''):((typeof S==='object'&&S&&S.cfg&&S.cfg.provDef)||''),lc=c&&c.loc||'';
  return `<div class="grid g2"><div><label for="cu-pv">Provincia</label><select id="cu-pv"><option value="">${GEO_SD}</option>${PROV_AR.map(p=>`<option ${p===pv?'selected':''}>${esc(p)}</option>`).join('')}</select></div>
  <div><label for="cu-lc">Localidad</label><input id="cu-lc" list="cu-lcl" maxlength="40" autocomplete="off" placeholder="Ej.: San Ramón de la Nueva Orán" value="${esc(lc)}"><datalist id="cu-lcl">${geoLocs(pv).map(x=>`<option value="${esc(x)}">`).join('')}</datalist></div></div>
  ${c&&(c.addr||c.zone)?`<p class="sm mut" style="margin:.1rem 0 .4rem">${c.addr?'Dirección: '+esc(c.addr):''}${c.addr&&c.zone?' · ':''}${c.zone?'Zona: '+esc(c.zone):''} (se conservan)</p>`:''}`;}
@@ -17736,7 +17740,8 @@ showLogin=function(){const r=_sl.apply(this,arguments);try{const L=document.getE
 (function(){
 const D=(typeof window!=='undefined'&&(window.RAVE_DEMO||window.VBF_DEMO))||null;if(!D||typeof buildPubDoc!=='function')return;
 /* V27.78 · un catálogo que no es de comercio (p. ej. gimnasio) viene de una capa de rubro con su propia elección de rubro y su propia web */
-if(D.catalogo&&!['almacen','carniceria'].includes(D.catalogo))return;
+/* V27.84 · los sistemas de clientes distribuidores (capa distcli: membranas, motos) usan este frente con su propio tema */
+if(D.catalogo&&!['almacen','carniceria','membranas','motos'].includes(D.catalogo))return;
 const FAM=D.catalogo==='almacen'?'mostrador':D.catalogo==='carniceria'?'carniceria':D.canal==='may'?'distribuidora':'mayorista';
 /* [color principal, color oscuro, ícono, etiqueta, título, bajada] */
 const T={
@@ -17760,6 +17765,8 @@ const T={
  corralon:['#F59E0B','#2A1F0E','🧱','Corralón y materiales','Todo para tu obra, <em>en un solo lugar</em>','Cemento, áridos, hierros, ladrillos, sanitarios y pisos. Precio por cantidad y entrega en obra.'],
  limpieza:['#1A9BB0','#07323A','🧴','Limpieza por mayor','Limpieza e higiene, <em>por bulto</em>','Lavandina, detergente, papel, perfumería e insumos con precio por cantidad.']};
 T.fiambrerm=T.fiambreria;T.repuestos=T.repuestosm;T.parafernalia=T.parafernaliam;
+T.membranas=['#0d9488','#06302C','🏠','Distribuidor de impermeabilización','Tu techo sin goteras, <em>con el material justo</em>','Membranas asfálticas y líquidas, pinturas, selladores, imprimación y accesorios. Precio por rollo, balde y palet, con entrega en todo el NOA.'];
+T.motos=['#dc2626','#3A0B0B','🏍️','Distribuidor de repuestos de motos','El repuesto justo <em>para cada moto</em>','Transmisión, frenos, filtros, eléctrico, cubiertas y lubricantes para Honda, Yamaha, Motomel, Gilera, Corven, Zanella, Keller y Bajaj. Buscá por modelo, código o código alternativo.'];
 T.textil=['#2F6FA8','#0D2540','🧵','Textil por mayor','Ropa de trabajo y básicos, <em>por docena y por fardo</em>','Remeras, buzos, pantalones, blanquería y mercería con precio por cantidad.'];
 T.representante=['#5B6B8C','#161C2E','🤝','Representante de marcas','Tus marcas de siempre, <em>en tu zona</em>','Pedidos para comercios con precio por cantidad, entrega y cuenta corriente.'];
 const DEF={mostrador:'almacen',carniceria:'carniceria',mayorista:'bebidas',distribuidora:'bebidas'}[FAM];
@@ -17768,8 +17775,8 @@ const BEN={mostrador:[['🛍️','Retiro en el local','Sin cargo y sin fila'],['
  mayorista:[['📦','Precio por cantidad','Display, fardo y pallet'],['🧾','Factura A y B','Para tu negocio'],['🚚','Entrega a comercios','Coordinamos por WhatsApp'],['💳','Cuenta corriente','Para clientes habituales']],
  distribuidora:[['📦','Precio por bulto','Display, fardo y pallet'],['🧑‍💼','Preventista','Te visitamos con el pedido'],['🚚','Reparto programado','Hoja de ruta por zona'],['💳','Cuenta corriente','Para comercios habituales']]}[FAM];
 window.vbFrenteProds=function(){try{const R={};(S.rubros||[]).forEach(r=>{R[r.id]=r.name;});return S.products.map(p=>({id:p.id,name:p.name,price:p.price,unit:p.unit,cat:R[p.rubro]||''}));}catch(e){return[];}};
-window.vbFrenteCfg=function(){let k=window.VBF_RUBRO||'';if(!k)try{k=localStorage.getItem('vbr.rubro')||'';}catch(e){}if(!T[k])k=DEF;const t=T[k];const tn=(typeof S==='object'&&S&&S.tenant)||{};
- return{k,acc:t[0],dark:t[1],ic:t[2],kick:t[3],h1:t[4],sub:t[5],ben:k==='corralon'?[['🚚','Entrega en obra','Con camión propio'],['📦','Precio por cantidad','Por bolsa, pallet y metro'],['🧾','Factura A y B','Para empresas y constructores'],['💳','Cuenta corriente','Para clientes habituales']]:BEN,may:FAM==='mayorista'||FAM==='distribuidora',
+window.vbFrenteCfg=function(){let k=window.VBF_RUBRO||(T[D.catalogo]?D.catalogo:'');if(!k)try{k=localStorage.getItem('vbr.rubro')||'';}catch(e){}if(!T[k])k=DEF;const t=T[k];const tn=(typeof S==='object'&&S&&S.tenant)||{};
+ return{k,acc:t[0],dark:t[1],ic:t[2],kick:t[3],h1:t[4],sub:t[5],ben:window.VBF_BEN||(k==='corralon'?[['🚚','Entrega en obra','Con camión propio'],['📦','Precio por cantidad','Por bolsa, pallet y metro'],['🧾','Factura A y B','Para empresas y constructores'],['💳','Cuenta corriente','Para clientes habituales']]:BEN),may:FAM==='mayorista'||FAM==='distribuidora',
   name:tn.name||D.nombre,slogan:tn.slogan||'',addr:tn.address||'',phone:tn.phone||'',wa:String(tn.wa||'').replace(/\D/g,'')};};
 /* lo que corre dentro de la tienda */
 const FRONT=function(){
@@ -19416,12 +19423,15 @@ const lsG=k=>{try{return localStorage.getItem(ns+k);}catch(e){return null;}},lsS
 try{const V="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#242220'/><path d='M15 16h9l8 22 8-22h9L37 48h-10z' fill='#FF841A'/></svg>");
  document.querySelectorAll('link[rel~="icon"]').forEach(l=>l.remove());const l=document.createElement('link');l.rel='icon';l.href=V;document.head.appendChild(l);}catch(e){}
 /* ---------- 5) al llegar de elegir rubro: tapa hasta que se ve la tienda ---------- */
-try{if(window.name==='vb2-tienda'||/[?&]rubro=/.test(location.search)){
+try{const pre=document.getElementById('vb2-tapa');if(pre||window.name==='vb2-tienda'||/[?&]rubro=/.test(location.search)){
  const st=document.createElement('style');st.textContent='#vb2-tapa{position:fixed;inset:0;z-index:2147483646;background:#0b0b0d;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#f4f1ea;font:600 15px Poppins,system-ui,sans-serif;transition:opacity .25s}#vb2-tapa i{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:#FF841A;animation:vb2g 0.8s linear infinite}@keyframes vb2g{to{transform:rotate(360deg)}}';
- document.head.appendChild(st);const t=document.createElement('div');t.id='vb2-tapa';t.innerHTML='<i></i><span>Abriendo la tienda de la demo…</span>';(document.body||document.documentElement).appendChild(t);
- const t0=Date.now();const fin=()=>{t.style.opacity='0';setTimeout(()=>{t.remove();st.remove();},260);};
+ let t=pre;if(!t){document.head.appendChild(st);t=document.createElement('div');t.id='vb2-tapa';t.innerHTML='<i></i><span>Abriendo la demo…</span>';(document.body||document.documentElement).appendChild(t);}
+ const t0=Date.now();const fin=()=>{t.style.opacity='0';setTimeout(()=>{t.remove();st.remove();const s0=document.getElementById('vb2-tapa-css');s0&&s0.remove();},260);};let d0=null,n0=0;
  const chk=()=>{const f=document.getElementById('pubframe')||document.querySelector('iframe[name=pubframe]');let ok=false;
-  try{ok=!!(f&&f.contentDocument&&f.contentDocument.readyState==='complete'&&f.contentDocument.body&&f.contentDocument.body.children.length);}catch(e){ok=!!f;}
+  try{const d=f&&f.contentDocument;ok=!!(d&&d.readyState==='complete'&&d.body&&d.body.children.length&&!d.getElementById('moda-pre'));
+   /* la tienda tiene que quedar quieta (mismo documento dos vueltas seguidas): si el marco se rearma, se espera */
+   if(ok){if(d!==d0){d0=d;n0=0;ok=false;}else if(++n0<2)ok=false;}}catch(e){ok=!!f;}
+  if(document.getElementById('vbr-ov'))ok=true;   /* el selector de rubro ya está a la vista */
   if(!ok&&!f&&document.readyState==='complete'&&Date.now()-t0>1200&&!document.querySelector('iframe[srcdoc]'))ok=true;   /* demos sin marco */
   if(/^#acceso/.test(location.hash))ok=true;
   if(ok||Date.now()-t0>7000){setTimeout(fin,ok?350:0);return;}setTimeout(chk,120);};
@@ -19432,20 +19442,40 @@ function abrirAcceso(){try{if(window.RAVE_API&&typeof window.RAVE_API.openPanel=
  const b=[...document.querySelectorAll('a,button')].find(x=>/acceso del equipo/i.test(x.textContent||''));if(b)return b.click();location.hash='#acceso';}
 window.vbAbrirAcceso=abrirAcceso;
 const LOGOS='.gfx-bar b,nav > div > b:first-child,.fx-brand,#brand-title,header .logo,header img,.brand-logo,.pub-logo,.hero-logo,.ap-logo,img[class*=logo],.logo,[data-vb-logo]';
-const RCSS=`.vb2-rib{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2147482000;display:flex;align-items:center;gap:.55rem;max-width:calc(100vw - 150px);box-sizing:border-box;
- padding:.42rem .45rem .42rem .8rem;border-radius:999px;font:500 12.5px/1.3 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#e9e9ee;background:rgba(18,18,22,.92);
- border:1px solid rgba(255,255,255,.1);box-shadow:0 10px 30px rgba(0,0,0,.28);backdrop-filter:blur(8px);white-space:nowrap}
-.vb2-rib b{font-weight:700;color:#fff}.vb2-rib .vb2-k{padding:.08rem .45rem;border-radius:99px;background:rgba(255,132,26,.18);color:#ff9a45;font-weight:800;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase}
-.vb2-rib .vb2-m{overflow:hidden;text-overflow:ellipsis}
-.vb2-rib button{font:inherit;cursor:pointer;border-radius:99px;min-height:32px}.vb2-rib .vb2-go{padding:.25rem .85rem;border:0;background:#ff841a;color:#111;font-weight:800}
-.vb2-rib .vb2-go:hover{filter:brightness(1.06)}.vb2-rib .vb2-x{width:30px;border:0;background:transparent;color:#a1a1aa;font-size:15px;line-height:1;padding:0}
-.vb2-rib .vb2-x:hover{color:#fff}@media (max-width:640px){.vb2-rib{bottom:84px;max-width:calc(100vw - 24px)}.vb2-rib .vb2-t2{display:none}}`;
+/* V27.85 · píldora: SÓLO el botón «Entrar al sistema» (con ✕ para ocultarla), con el acento de cada demo (--vb2-acc / --vb2-ink, o el naranja
+   que las capas tiñen), y se corre sola si tapa un botón o una barra fija del frente (abajo al centro → izquierda → más arriba). */
+const RCSS=`.vb2-rib{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:2147482000;display:flex;align-items:center;gap:2px;
+ box-sizing:border-box;padding:4px;border-radius:999px;background:rgba(18,18,22,.9);border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 28px rgba(0,0,0,.28);
+ backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:700 13px/1 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;transition:opacity .2s}
+.vb2-rib.vb2-izq{left:12px;transform:none}.vb2-rib.vb2-der{left:auto;right:12px;transform:none}
+.vb2-rib button{font:inherit;cursor:pointer;margin:0;-webkit-tap-highlight-color:transparent}
+.vb2-rib .vb2-go{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 15px;border:0;border-radius:999px;background:var(--vb2-acc,#ff841a);color:var(--vb2-ink,#111);letter-spacing:.01em}
+.vb2-rib .vb2-go svg{width:15px;height:15px;flex:none}.vb2-rib .vb2-go:hover{filter:brightness(1.08)}.vb2-rib .vb2-go:focus-visible,.vb2-rib .vb2-x:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.vb2-rib .vb2-x{width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#a1a1aa;font-size:14px;line-height:1;padding:0}.vb2-rib .vb2-x:hover{color:#fff;background:rgba(255,255,255,.08)}
+@media print{.vb2-rib{display:none}}`;
+const ICO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg>';
+/* ¿la píldora tapa algo que se toca (botón, enlace, campo) o una barra fija del frente? */
+const TOCA='a,button,input,select,textarea,summary,label,[role=button],[role=tab],[onclick],[tabindex]:not([tabindex="-1"])';
+function tapa(doc,r){let n=0;try{const R=r.getBoundingClientRect();if(!R.width)return false;const fr=doc.defaultView.frameElement;const F=fr?fr.getBoundingClientRect():{left:0,top:0};
+ const pts=[[R.left+6,R.top+R.height/2],[R.right-6,R.top+R.height/2],[R.left+R.width/2,R.top+3],[R.left+R.width/2,R.bottom-3],[R.left+R.width*.25,R.top+R.height/2],[R.left+R.width*.75,R.top+R.height/2]];
+ const fija=e=>{for(let x=e,n=0;x&&x.nodeType===1&&n<12;x=x.parentElement,n++){const p=doc.defaultView.getComputedStyle(x).position;if(p==='fixed'||p==='sticky')return true;}return false;};
+ for(const[x,y]of pts){const L=doc.elementsFromPoint(x,y).filter(e=>!r.contains(e));const e=L[0];
+  if(e&&e!==doc.body&&e!==doc.documentElement&&(e.closest(TOCA)||fija(e)))n++;
+  if(fr){const P=document.elementsFromPoint(x+F.left,y+F.top);for(const q of P){if(q===fr||q.contains(fr))break;if(q.closest('#vbg-ov,#vbr-ov,#vb2-tapa'))continue;if(q.closest(TOCA)){n++;break;}}}}
+ }catch(e){}return n;}
+const POS=[['',16],['vb2-izq',16],['vb2-der',16],['',74],['vb2-izq',74],['',132],['vb2-izq',132]];
+const pon=(r,c,b)=>{r.classList.remove('vb2-izq','vb2-der');if(c)r.classList.add(c);r.style.bottom='calc('+b+'px + env(safe-area-inset-bottom,0px))';};
+function ubicar(doc,r){if(!r||!r.isConnected)return;let best=null;for(const[c,b]of POS){pon(r,c,b);const n=tapa(doc,r);if(!n)return;if(!best||n<best[2])best=[c,b,n];}if(best)pon(r,best[0],best[1]);}
 function ribbon(doc){if(!doc||!doc.body||doc.querySelector('.vb2-rib')||lsG('vb2.rib')==='0')return;
  if(!doc.getElementById('vb2-rcss')){const st=doc.createElement('style');st.id='vb2-rcss';st.textContent=RCSS;(doc.head||doc.body).appendChild(st);}
- const r=doc.createElement('div');r.className='vb2-rib';r.setAttribute('role','note');
- r.innerHTML='<span class="vb2-k">Demo</span><span class="vb2-m">Para entrar al sistema: <b>doble clic en el logo</b><span class="vb2-t2"> o «Acceso del equipo»</span></span><button type="button" class="vb2-go">Entrar al sistema</button><button type="button" class="vb2-x" aria-label="Ocultar este aviso" title="Ocultar">✕</button>';
+ const r=doc.createElement('div');r.className='vb2-rib';r.setAttribute('role','region');r.setAttribute('aria-label','Demo: acceso al sistema');
+ r.innerHTML='<button type="button" class="vb2-go" title="También: doble clic en el logo">'+ICO+'<span>Entrar al sistema</span></button><button type="button" class="vb2-x" aria-label="Ocultar el botón Entrar al sistema" title="Ocultar">✕</button>';
  r.querySelector('.vb2-go').onclick=abrirAcceso;r.querySelector('.vb2-x').onclick=()=>{lsS('vb2.rib','0');r.remove();};
- doc.body.appendChild(r);}
+ doc.body.appendChild(r);const w=doc.defaultView;let t=0;const re=()=>{clearTimeout(t);t=setTimeout(()=>ubicar(doc,r),180);};
+ try{w.addEventListener('scroll',re,{passive:true});w.addEventListener('resize',re);addEventListener('resize',re);}catch(e){}
+ setTimeout(()=>ubicar(doc,r),60);setTimeout(()=>ubicar(doc,r),900);
+ /* se revisa cada tanto (aparecen botones flotantes, se cierra la guía, cambia la página) */
+ const iv=setInterval(()=>{if(!r.isConnected)return clearInterval(iv);if(!doc.hidden)ubicar(doc,r);},2500);}
 function enganchar(doc){if(!doc||!doc.body||doc.__vb2)return;doc.__vb2=1;
  doc.addEventListener('dblclick',e=>{const t=e.target&&e.target.closest&&e.target.closest(LOGOS);if(t){e.preventDefault();abrirAcceso();}},true);
  const L=doc.querySelector(LOGOS);if(L&&!L.title)L.title='Doble clic: acceso del equipo';}
@@ -20513,7 +20543,7 @@ function nlMatrixHTML(){const M=nlUI.moda;const fm=nlFamMap()[M.fam];if(!fm)retu
  return `<div class="tw"><table><thead><tr><th>Color</th>${sizes.map(s=>`<th class="r">${esc(s)}</th>`).join('')}<th class="r">Total</th></tr></thead><tbody>${rows}</tbody><tfoot><tr><th>Total</th>${colTot.map(v=>`<th class="r">${v}</th>`).join('')}<th class="r">${grand}</th></tr></tfoot></table></div><p class="sm mut">Cada celda muestra el stock según la vista elegida y, debajo, <b>Local / Depósito / Online</b>. Tocá una celda para mover o ajustar.</p>`;}
 function nlQuiebres(){const out=[];S.products.filter(p=>p.fam&&p.active).forEach(p=>{const d=(p.loc&&p.loc.dep)||0;if(p.stock<=0&&d>0)out.push(p);});return out;}
 function nlProdOpts(sel){return S.products.filter(p=>p.fam&&p.active).map(p=>`<option value="${p.id}" ${p.id===sel?'selected':''}>${esc(pfull(p))} · ${p.stock}/${(p.loc&&p.loc.dep)||0}/${(p.loc&&p.loc.onl)||0}</option>`).join('');}
-reg('moda','Moda: talles y stock','box','edit_products',()=>{const M=nlUI.moda;const T=[['mat','Matriz talle × color'],['mov','Traspasos y mermas'],['inv','Toma de inventario'],['his','Movimientos']];
+reg('moda',MR().ropa?'Moda: talles y stock':'Variantes y stock','box','edit_products',()=>{const M=nlUI.moda;const T=[['mat',MR().ropa?'Matriz talle × color':'Matriz variante × color'],['mov','Traspasos y mermas'],['inv','Toma de inventario'],['his','Movimientos']];
  const q=nlQuiebres();let body='';
  if(M.tab==='mat'){body=`<div class="card"><div class="row" style="flex-wrap:wrap"><label class="sp" for="nl-mf">Modelo</label><select id="nl-mf" data-nlchg="mfam" style="max-width:340px">${nlFamOpts(M.fam)}</select>
    ${[['tot','Total'],['loc','Local'],['dep','Depósito'],['onl','Online']].map(([k,t])=>`<button class="btn sm ${M.view===k?'gold':''}" data-act="nlView" data-v="${k}">${t}</button>`).join('')}</div><div style="margin-top:.6rem">${nlMatrixHTML()}</div></div>
@@ -20529,7 +20559,7 @@ reg('moda','Moda: talles y stock','box','edit_products',()=>{const M=nlUI.moda;c
    ${c?`<div class="tw" style="margin-top:.7rem"><table><thead><tr><th>Producto</th><th class="r">Sistema</th><th class="r">Contado</th></tr></thead><tbody>${c.rows.map((r,i)=>`<tr><td>${esc(r.name)}</td><td class="r">${r.sys}</td><td class="r"><input data-nlinp="cnt" data-i="${i}" inputmode="numeric" style="width:90px;text-align:right" placeholder="${r.sys}" value="${r.v===''?'':esc(String(r.v))}"></td></tr>`).join('')}</tbody></table></div><p class="sm mut">Dejá en blanco lo que coincide con el sistema. Sólo se ajustan las diferencias, con auditoría.</p><button class="btn gold" data-act="nlCountApply">Aplicar conteo</button>`:'<p class="sm mut">Elegí categoría y ubicación para generar la planilla de conteo.</p>'}</div>
    <div class="card"><h3>Historial de tomas</h3><div class="tw"><table><thead><tr><th>Fecha</th><th>Ubicación</th><th>Detalle</th><th class="r">Con diferencia</th><th class="r">Valor</th></tr></thead><tbody>${NL().counts.slice().reverse().map(x=>`<tr><td>${fmtDT(x.ts)}</td><td>${esc(NL_LN[x.loc]||x.loc)}</td><td>${esc(x.label)}</td><td class="r">${x.adj} / ${x.items}</td><td class="r ${x.val<0?'neg':''}">${money(x.val)}</td></tr>`).join('')||'<tr><td colspan="5" class="mut">Todavía no hay tomas.</td></tr>'}</tbody></table></div></div>`;}
  if(M.tab==='his'){body=`<div class="card"><div class="row"><h3 class="sp">Movimientos entre ubicaciones, mermas y conteos</h3></div><div class="tw"><table><thead><tr><th>Fecha</th><th>Tipo</th><th>Producto</th><th class="r">Cant.</th><th>Detalle</th><th>Usuario</th></tr></thead><tbody>${NL().moves.slice().reverse().slice(0,120).map(m=>`<tr><td class="sm">${fmtDT(m.ts)}</td><td><span class="tag ${m.type==='merma'?'bad':''}">${esc(m.type)}</span></td><td>${esc(m.name)}</td><td class="r">${m.qty}</td><td class="sm">${m.type==='traspaso'?esc(NL_LN[m.from]+' → '+NL_LN[m.to]):''} ${esc(m.motivo||'')}</td><td class="sm">${esc(m.user)}</td></tr>`).join('')||'<tr><td colspan="6" class="mut">Sin movimientos todavía.</td></tr>'}</tbody></table></div></div>`;}
- return `<div class="row"><h1 class="sp">Moda: talles, colores y ubicaciones</h1></div><div class="rtabs" role="tablist">${T.map(([k,t])=>`<button class="rtab ${M.tab===k?'on':''}" data-act="nlModaTab" data-t="${k}">${t}</button>`).join('')}</div>${body}`;},null,'Moda');
+ return `<div class="row"><h1 class="sp">${MR().ropa?'Moda: talles, colores y ubicaciones':'Variantes, colores y ubicaciones'}</h1></div><div class="rtabs" role="tablist">${T.map(([k,t])=>`<button class="rtab ${M.tab===k?'on':''}" data-act="nlModaTab" data-t="${k}">${t}</button>`).join('')}</div>${body}`;},null,'Moda');
 nlCh.mfam=el=>{nlUI.moda.fam=el.value;rerender();};
 nlIn.cnt=el=>{const c=nlUI.moda.count;if(c)c.rows[+el.dataset.i].v=el.value;};
 A.nlModaTab=el=>{nlUI.moda.tab=el.dataset.t;rerender();};
@@ -20556,7 +20586,7 @@ function nlOrderModal(lines,cust){
   <div class="grid g2"><div><label for="no-c">Clienta</label><select id="no-c"><option value="">— nueva / sin ficha —</option>${cs.map(c=>`<option value="${c.id}" ${c.id===cust?'selected':''}>${esc(custFull(c))}</option>`).join('')}</select></div><div><label for="no-n">Nombre (si no tiene ficha)</label><input id="no-n" maxlength="60"></div>
   <div><label for="no-t">Entrega</label><select id="no-t">${nlOpt([['envio','Envío a domicilio'],['retiro','Retiro en el local']],'envio')}</select></div><div><label for="no-k">Canal de venta</label><select id="no-k">${nlOpt([['web','Tienda web'],['ig','Instagram'],['wa','WhatsApp']],'web')}</select></div></div>
   <label for="no-a">Dirección de entrega</label><input id="no-a" maxlength="120" placeholder="Calle y número, barrio (ejemplo)"><label for="no-s">Costo de envío ($)</label><input id="no-s" inputmode="decimal" placeholder="3500">
-  <p class="sm mut">Al crear el pedido se <b>reserva el stock del bucket Online</b>. Si no alcanza, traspasá desde el Depósito en «Moda: talles y stock».</p>`;
+  <p class="sm mut">Al crear el pedido se <b>reserva el stock del bucket Online</b>. Si no alcanza, traspasá desde el Depósito en «${MR().ropa?'Moda: talles y stock':'Variantes y stock'}».</p>`;
  const w=modal('Nuevo pedido online',body(),{wide:true,okText:'Crear pedido',onOk:w=>{
   const f={lines:L.filter(l=>l.qty>0),cust:val('no-c'),name:val('no-n').trim(),shipType:val('no-t'),channel:val('no-k'),addr:val('no-a').trim(),shipCost:Math.round((parseNum(val('no-s')||'0')||0)*100)};
   if(!f.cust&&!f.name)return w._err('Falta la clienta o el nombre.'),false;if(f.shipType==='envio'&&!f.addr)return w._err('Falta la dirección de entrega.'),false;
@@ -20644,7 +20674,7 @@ A.nlOpNew=()=>{const tal=(NL().talleres||[]).map(id=>[id,nlSupName(id)]);if(!tal
  sync();document.getElementById('op-f').addEventListener('change',sync);};
 
 /* ===== Tablero de moda (BI) ===== */
-reg('bimoda','Tablero de moda','chart','view_cost',()=>{const n=NL();const days=nlUI.bi.days;const since=dkey(now()-(days-1)*86400000);
+reg('bimoda',MR().ropa?'Tablero de moda':'Tablero del negocio','chart','view_cost',()=>{const n=NL();const days=nlUI.bi.days;const since=dkey(now()-(days-1)*86400000);
  const sales=S.sales.filter(s=>s.status==='ok'&&dkey(s.ts)>=since&&s.items.some(i=>(prod(i.pid)||{}).fam));
  const gmv=sales.reduce((a,s)=>a+s.total,0),tk=sales.length?Math.round(gmv/sales.length):0;
  const units=sales.reduce((a,s)=>a+s.items.reduce((b,i)=>b+i.qty,0),0),upt=sales.length?units/sales.length:0;
@@ -20666,14 +20696,14 @@ reg('bimoda','Tablero de moda','chart','view_cost',()=>{const n=NL();const days=
  const stv={loc:0,dep:0,onl:0};S.products.filter(p=>p.fam&&p.active).forEach(p=>{['loc','dep','onl'].forEach(w=>{stv[w]+=Math.max(0,nlLocGet(p,w))*(p.cost||0);});});
  const stU=S.products.filter(p=>p.fam&&p.active).reduce((a,p)=>a+Math.max(0,nlTotal(p)),0);const sell=(units+stU)>0?units/(units+stU)*100:0;
  const pc=v=>v==null?'N/D':String(Math.round(v*10)/10).replace('.',',')+' %';
- return `<div class="row"><h1 class="sp">Tablero de moda</h1><span class="tag sim">${IS_CLIENT?'':'DATOS DE EJEMPLO'}</span><button class="btn sm gold" data-act="nlVisit">+1 ingreso al local</button></div>
+ return `<div class="row"><h1 class="sp">${MR().ropa?'Tablero de moda':'Tablero del negocio'}</h1><span class="tag sim">${IS_CLIENT?'':'DATOS DE EJEMPLO'}</span><button class="btn sm gold" data-act="nlVisit">+1 ingreso al local</button></div>
  <div class="row" style="flex-wrap:wrap">${[7,14,30].map(d=>`<button class="btn sm ${days===d?'gold':''}" data-act="nlBiDays" data-d="${d}">${d} días</button>`).join('')}<span class="sm mut">Del ${since} a hoy · zona horaria de Salta</span></div>
  <div class="grid g4">
-  <div class="kpi"><small>GMV (ventas brutas)</small><b>${money(gmv)}</b><span class="sm mut">Σ total de ventas de moda</span></div>
+  <div class="kpi"><small>GMV (ventas brutas)</small><b>${money(gmv)}</b><span class="sm mut">Σ total de ventas${MR().ropa?' de moda':''}</span></div>
   <div class="kpi"><small>Ticket promedio</small><b>${money(tk)}</b><span class="sm mut">GMV ÷ ${sales.length} ventas</span></div>
   <div class="kpi"><small>Productos por ticket (UPT)</small><b>${String(Math.round(upt*100)/100).replace('.',',')}</b><span class="sm mut">${units} u ÷ ${sales.length}</span></div>
   <div class="kpi"><small>Margen bruto estimado</small><b>${pc(mg)}</b><span class="sm mut">(ventas − costo) ÷ ventas · no descuenta gastos</span></div>
-  <div class="kpi"><small>Conversión con guía de talle</small><b>${pc(convP)}</b><span class="sm mut">${viaP} ventas ÷ ${sesions} consultas de talle</span></div>
+  <div class="kpi"><small>${MR().ropa?'Conversión con guía de talle':'Conversión con asesoramiento'}</small><b>${pc(convP)}</b><span class="sm mut">${viaP} ventas ÷ ${sesions} consultas${MR().ropa?' de talle':''}</span></div>
   <div class="kpi"><small>Conversión directa</small><b>${pc(convD)}</b><span class="sm mut">${dir} ventas ÷ (${visits} ingresos − ${sesions} sesiones)</span></div>
   <div class="kpi"><small>Devoluciones</small><b>${pc(retPct)}</b><span class="sm mut">${retU} u devueltas ÷ ${units} vendidas</span></div>
   <div class="kpi"><small>Sell-through</small><b>${pc(sell)}</b><span class="sm mut">vendidas ÷ (vendidas + stock actual)</span></div></div>
@@ -20681,7 +20711,7 @@ reg('bimoda','Tablero de moda','chart','view_cost',()=>{const n=NL();const days=
   <details><summary class="sm">Ver como tabla</summary><div class="tw"><table><thead><tr><th>Día</th><th class="r">Ventas</th></tr></thead><tbody>${dk.slice().reverse().map(k=>`<tr><td>${k}</td><td class="r">${money(byDay[k]||0)}</td></tr>`).join('')}</tbody></table></div></details></div>
   <div class="card"><h3>Mix de canal</h3><div class="tw"><table><thead><tr><th>Canal</th><th class="r">Ventas</th><th class="r">Participación</th></tr></thead><tbody><tr><td>Local</td><td class="r">${money(ch.loc)}</td><td class="r">${pc(gmv?ch.loc/gmv*100:null)}</td></tr><tr><td>Online</td><td class="r">${money(ch.onl)}</td><td class="r">${pc(gmv?ch.onl/gmv*100:null)}</td></tr></tbody></table></div>
   <h3>Stock valorizado a costo</h3><div class="tw"><table><tbody>${['loc','dep','onl'].map(w=>`<tr><td>${NL_LN[w]}</td><td class="r">${money(stv[w])}</td></tr>`).join('')}</tbody></table></div></div></div>
- <div class="grid g2"><div class="card"><h3>Devoluciones por talle</h3><div class="tw"><table><thead><tr><th>Talle</th><th class="r">Unidades</th></tr></thead><tbody>${Object.entries(rt).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="r">${v}</td></tr>`).join('')||'<tr><td colspan="2" class="mut">Sin devoluciones.</td></tr>'}</tbody></table></div>
+ <div class="grid g2"><div class="card"><h3>${MR().ropa?'Devoluciones por talle':'Devoluciones por variante'}</h3><div class="tw"><table><thead><tr><th>${MR().ropa?'Talle':'Variante'}</th><th class="r">Unidades</th></tr></thead><tbody>${Object.entries(rt).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="r">${v}</td></tr>`).join('')||'<tr><td colspan="2" class="mut">Sin devoluciones.</td></tr>'}</tbody></table></div>
   <h3>Por motivo</h3><div class="tw"><table><tbody>${Object.entries(rr).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<tr><td>${esc(NL_RSN[k]||k)}</td><td class="r">${v}</td></tr>`).join('')||'<tr><td class="mut">—</td></tr>'}</tbody></table></div></div>
   <div class="card"><h3>Ranking ABC por modelo</h3><div class="tw"><table><thead><tr><th>Modelo</th><th class="r">Unid.</th><th class="r">Ventas</th><th class="r">Margen</th><th>Clase</th></tr></thead><tbody>${abcR.slice(0,14).map(({id,x,cls})=>`<tr><td>${esc((nlFamMap()[id]||{}).name||id)}</td><td class="r">${x.u}</td><td class="r">${money(x.v)}</td><td class="r">${pc(x.v?(x.v-x.c)/x.v*100:null)}</td><td><span class="tag ${cls==='A'?'ok':cls==='C'?'warn':''}">${cls}</span></td></tr>`).join('')||'<tr><td colspan="5" class="mut">Sin datos suficientes.</td></tr>'}</tbody></table></div><p class="sm mut">A = hasta el 80 % acumulado de ventas · B = hasta 95 % · C = el resto.</p></div></div>
  <div class="card"><h3>Slow movers (sin ventas en ${days} días) · capital inmovilizado ${money(slowVal)}</h3><div class="tw"><table><thead><tr><th>Producto</th><th class="r">Stock total</th><th class="r">Valor a costo</th></tr></thead><tbody>${slow.slice(0,15).map(p=>`<tr><td>${esc(pfull(p))}</td><td class="r">${nlTotal(p)}</td><td class="r">${money(nlTotal(p)*(p.cost||0))}</td></tr>`).join('')||'<tr><td colspan="3" class="mut">Todo rota.</td></tr>'}</tbody></table></div></div>${nlNotifyCard()}`;},null,'Moda');
@@ -20813,6 +20843,12 @@ const urCsv=(name,h,rows)=>download(name,toCSV(h,rows),'text/csv;charset=utf-8')
 
 /* ---------------- estado propio (S.ur) ---------------- */
 function urSeedChat(){const t=now();const m=(f,x,ago)=>({from:f,t:x,ts:t-ago*60000});
+ if(!MR().ropa)return[
+  {id:'ch1',who:'Sofía Álvarez',src:'ig',unread:2,msgs:[m('c','¡Hola! ¿El termo de acero de 1 L lo tienen en el local?',95),m('c','Es para retirar hoy si se puede',92)]},
+  {id:'ch2',who:'Camila Torres',src:'wa',unread:1,msgs:[m('c','Buenas, hacen envíos a Tucumán? Cuánto sale?',300)]},
+  {id:'ch3',who:'Visitante web',src:'web',unread:1,msgs:[m('c','¿La freidora de aire de 4 L tiene garantía?',640)]},
+  {id:'ch4',who:'Lucía Gómez',src:'wa',unread:0,msgs:[m('c','Gracias! Ya me llegó el pedido',2900),m('t','De nada Lucía! Cualquier cambio nos escribís 🙌',2880)]},
+  {id:'ch5',who:'Valentina Ruiz',src:'ig',unread:0,msgs:[m('c','Qué lindo el set de vasos de vidrio! Hay en verde?',4300),m('t','Hola Valen! Sí, quedan 2 en verde. Te lo separamos?',4280),m('c','Sí porfa, paso mañana',4270)]}];
  return[
   {id:'ch1',who:'Sofía Álvarez',src:'ig',unread:2,msgs:[m('c','¡Hola! ¿El reloj con brillos dorado lo tienen en el local?',95),m('c','Es para retirar hoy si se puede',92)]},
   {id:'ch2',who:'Camila Torres',src:'wa',unread:1,msgs:[m('c','Buenas, hacen envíos a Tucumán? Cuánto sale?',300)]},
@@ -20930,7 +20966,7 @@ reg('ur_stats','Ventas por canal','chart','view_cost',()=>{const d=URUI.st.days;
   ${urGrid(urKpi('Facturado',money(L.reduce((a,s)=>a+s.total,0)))+urKpi('Ventas',L.length)+urKpi('Ticket promedio',money(L.length?Math.round(tot/L.length):0))+urKpi('Peso del canal online',Math.round((by.web[1]+by.ig[1]+by.wa[1])/tot*100)+' %'))}
   <div class="grid g3" style="align-items:start"><div class="card"><h3>Facturado por canal</h3>${Object.entries(by).map(([k,v])=>`<div style="margin:.5rem 0"><div class="row sm"><span class="sp">${esc(UR_CH[k])}</span><b>${money(v[1])}</b><span class="mut">${v[0]} ventas</span></div><div style="height:8px;background:var(--line);border-radius:4px"><div style="height:8px;width:${Math.round(v[1]/mx*100)}%;background:#14302C;border-radius:4px"></div></div></div>`).join('')}</div>
   <div class="card"><h3>Medios de pago</h3>${Object.entries(met).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="row sm" style="margin:.35rem 0"><span class="sp">${esc(UR_MET[k]||k)}</span><b>${money(v)}</b><span class="mut">${Math.round(v/tot*100)} %</span></div>`).join('')||'<p class="sm mut">Sin datos.</p>'}</div>
-  <div class="card"><h3>Ventas por sección</h3>${[['m','Mujer'],['h','Hombre'],['u','Unisex']].map(([k,l])=>`<div class="row sm" style="margin:.35rem 0"><span class="sp">${l}</span><b>${money(gg[k][1])}</b><span class="mut">${gg[k][0]} u.</span></div>`).join('')}</div><div class="card"><h3>Productos más vendidos</h3>${top.map(([n,v])=>`<div class="row sm" style="margin:.35rem 0"><span class="sp">${esc(n)}</span><b>${v[0]} u.</b><span class="mut">${money(v[1])}</span></div>`).join('')||'<p class="sm mut">Sin datos.</p>'}</div></div>`;});
+  ${MR().ropa?`<div class="card"><h3>Ventas por sección</h3>${[['m','Mujer'],['h','Hombre'],['u','Unisex']].map(([k,l])=>`<div class="row sm" style="margin:.35rem 0"><span class="sp">${l}</span><b>${money(gg[k][1])}</b><span class="mut">${gg[k][0]} u.</span></div>`).join('')}</div>`:''}<div class="card"><h3>Productos más vendidos</h3>${top.map(([n,v])=>`<div class="row sm" style="margin:.35rem 0"><span class="sp">${esc(n)}</span><b>${v[0]} u.</b><span class="mut">${money(v[1])}</span></div>`).join('')||'<p class="sm mut">Sin datos.</p>'}</div></div>`;});
 A.urStDays=el=>{URUI.st.days=+el.dataset.d;rerender();};
 
 /* ---------------- Pago Nube ---------------- */
@@ -21036,16 +21072,16 @@ reg('ur_apps','Aplicaciones instaladas','apps','customers',()=>{const T=UR();
 function urAud(){const t=now();const lastBuy={};S.sales.filter(s=>s.status==='ok'&&s.cust).forEach(s=>{if(!lastBuy[s.cust]||s.ts>lastBuy[s.cust])lastBuy[s.cust]=s.ts;});
  const cs=S.customers.filter(c=>!c.elim&&c.wa);const mon=new Date(t).getMonth()+1;const pts=NL().points;
  return[['vip','Clientes VIP',cs.filter(c=>c.nl&&c.nl.seg==='vip'),'Tenemos una novedad para vos antes que nadie.'],
-  ['rec','Recurrentes',cs.filter(c=>c.nl&&c.nl.seg==='recurrente'),'Llegó nueva colección y te guardamos tu talle.'],
+  ['rec','Recurrentes',cs.filter(c=>c.nl&&c.nl.seg==='recurrente'),(MR().ropa?'Llegó nueva colección y te guardamos tu talle.':'Llegaron novedades para tu casa y te guardamos un 10 % de descuento.')],
   ['ina','Sin comprar hace +60 días',cs.filter(c=>c.channel!=='mayorista'&&(!lastBuy[c.id]||t-lastBuy[c.id]>60*URMS)),'Te extrañamos 💛 Pasá y llevate un 10 % con el código VOLVE10.'],
   ['bday','Cumplen este mes',cs.filter(c=>c.birth&&+c.birth.slice(5,7)===mon),'Feliz cumple! Tenés un 15 % de regalo con el código CUMPLE15.'],
   ['pts','Con puntos para canjear',cs.filter(c=>(pts[c.id]||0)>=10),'Juntaste puntos en tu Club. Pasá a canjearlos!'],
-  ['may','Mayoristas',cs.filter(c=>c.channel==='mayorista'),'Entraron relojes y gorras nuevas. ¿Te mando la lista?']];}
+  ['may','Mayoristas',cs.filter(c=>c.channel==='mayorista'),(MR().ropa?'Entraron relojes y gorras nuevas. ¿Te mando la lista?':'Entraron termos, sartenes y deco de temporada. ¿Te mando la lista?')]];}
 reg('ur_mkt','Campañas y audiencias','mega','customers',()=>{const A1=urAud();const cps=S.coupons.filter(c=>c.active);const n=NL();
  return urHead('Marketing','ENVÍO POR WHATSAPP, SIN ENVÍO MASIVO')+`<div class="grid g3" style="align-items:start">${A1.map(([k,t,L,tx])=>`<div class="card"><h3>${esc(t)}</h3><div class="kpi"><b>${L.length}</b><span>clientas con WhatsApp</span></div><p class="sm mut">${esc(tx)}</p><button class="btn sm gold" data-act="urAudOpen" data-k="${k}" ${L.length?'':'disabled'}>Armar mensaje</button></div>`).join('')}</div>
  <div class="grid g3" style="align-items:start"><div class="card"><h3>Cupones activos</h3>${cps.map(c=>`<div class="row sm" style="margin:.3rem 0"><code class="sp">${esc(c.code)}</code><span>${c.type==='pct'?c.value+' %':money(c.value)}</span></div>`).join('')||'<p class="sm mut">Sin cupones activos.</p>'}<a class="btn sm" href="#panel/cupones">Ir a Descuentos</a></div>
  <div class="card"><h3>Ruleta y Gamificación</h3><p class="sm">Premios con descuento para sumar ventas y fidelizar.</p><span class="tag ${UR().rul.on?'ok':''}">${UR().rul.on?'Activa':'Desactivada'}</span> <a class="btn sm" href="#panel/ur_ruleta">Configurar</a></div>
- <div class="card"><h3>Avisos «Avisarme cuando vuelva»</h3><div class="kpi"><b>${n.notify.length}</b><span>clientas esperando reposición</span></div><a class="btn sm" href="#panel/moda">Ver en Talles y stock</a></div></div>
+ <div class="card"><h3>Avisos «Avisarme cuando vuelva»</h3><div class="kpi"><b>${n.notify.length}</b><span>clientas esperando reposición</span></div><a class="btn sm" href="#panel/moda">Ver en ${MR().ropa?'Talles y stock':'Variantes y stock'}</a></div></div>
  ${typeof nlNotifyCard==='function'?nlNotifyCard():''}`;});
 A.urAudOpen=el=>{const a=urAud().find(x=>x[0]===el.dataset.k);if(!a)return;const msg=UR().mk2.msg.replace('{texto}',a[3]);
  modal('Campaña: '+a[1],`<label for="mk-msg">Mensaje (usá {nombre} y {negocio})</label><textarea id="mk-msg" rows="4" style="width:100%">${esc(msg)}</textarea><p class="sm mut">WhatsApp no permite envío masivo desde un link: se abre un chat por clienta con el mensaje listo.</p>
@@ -21055,13 +21091,13 @@ A.urAudSend=el=>{const c=custById(el.dataset.id);if(!c)return;const m=val('mk-ms
 /* ---------------- Chat ---------------- */
 const UR_SRC={ig:'Instagram',wa:'WhatsApp',web:'Tienda web'};
 reg('ur_chat','Mensajes','chat','sell',()=>{const T=UR();const sel=T.chat.find(c=>c.id===URUI.chat.sel)||T.chat[0];if(sel&&sel.unread){sel.unread=0;save();}
- const QR=['Sí, tenemos stock en ese talle. ¿Querés que te lo separemos?','Hacemos envíos a todo el país. Pasame tu código postal y te cotizo.','Atendemos de lunes a sábado. ¡Te esperamos!','Te paso la guía de talles de la tienda: '+urPub()];
+ const QR=(MR().ropa?['Sí, tenemos stock en ese talle. ¿Querés que te lo separemos?','Hacemos envíos a todo el país. Pasame tu código postal y te cotizo.','Atendemos de lunes a sábado. ¡Te esperamos!','Te paso la guía de talles de la tienda: '+urPub()]:['Sí, tenemos stock. ¿Querés que te lo separemos?','Hacemos envíos a todo el país. Pasame tu código postal y te cotizo.','Atendemos de lunes a sábado. ¡Te esperamos!','Te paso el catálogo de la tienda: '+urPub()]);
  return urHead('Chat','RESPUESTAS SIMULADAS')+`<div class="ur-chat"><div class="card" style="padding:.4rem">${T.chat.map(c=>{const last=c.msgs[c.msgs.length-1];return`<button class="btn" style="display:block;width:100%;max-width:100%;overflow:hidden;text-align:left;margin:.2rem 0;${sel&&c.id===sel.id?'border-color:#14302C;':''}" data-act="urChatSel" data-id="${c.id}"><b>${esc(c.who)}</b> ${c.unread?`<span class="tag bad">${c.unread}</span>`:''}<span class="sm mut" style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(UR_SRC[c.src])} · ${esc(last.t)}</span></button>`;}).join('')}</div>
  <div class="card">${sel?`<div class="row"><h3 class="sp">${esc(sel.who)}</h3><span class="tag">${esc(UR_SRC[sel.src])}</span></div><div style="max-height:340px;overflow:auto;margin:.6rem 0">${sel.msgs.map(m=>`<div style="display:flex;justify-content:${m.from==='t'?'flex-end':'flex-start'};margin:.3rem 0"><div style="max-width:78%;padding:.5rem .7rem;border:1px solid var(--line);${m.from==='t'?'background:#14302C;color:#fff':'background:#fff'}">${esc(m.t)}<div class="sm" style="opacity:.6">${fmtDT(m.ts)}</div></div></div>`).join('')}</div>
  <div class="row" style="flex-wrap:wrap;gap:.3rem;margin-bottom:.4rem">${QR.map((q,i)=>`<button class="btn sm" data-act="urChatQr" data-i="${i}">${esc(q.slice(0,28))}…</button>`).join('')}</div>
  <textarea id="ur-reply" rows="2" style="width:100%" placeholder="Escribí tu respuesta"></textarea><div class="row" style="margin-top:.4rem"><button class="btn gold" data-act="urChatSend" data-id="${sel.id}">Enviar</button>${sel.src==='wa'?`<button class="btn" data-act="urChatWa" data-id="${sel.id}">Continuar en WhatsApp</button>`:''}</div>`:'<p class="mut">Sin conversaciones.</p>'}</div></div>`;});
 A.urChatSel=el=>{URUI.chat.sel=el.dataset.id;rerender();};
-A.urChatQr=el=>{const q=['Sí, tenemos stock en ese talle. ¿Querés que te lo separemos?','Hacemos envíos a todo el país. Pasame tu código postal y te cotizo.','Atendemos de lunes a sábado. ¡Te esperamos!','Te paso la guía de talles de la tienda: '+urPub()][+el.dataset.i];const t=$('#ur-reply');if(t)t.value=q;};
+A.urChatQr=el=>{const q=(MR().ropa?['Sí, tenemos stock en ese talle. ¿Querés que te lo separemos?','Hacemos envíos a todo el país. Pasame tu código postal y te cotizo.','Atendemos de lunes a sábado. ¡Te esperamos!','Te paso la guía de talles de la tienda: '+urPub()]:['Sí, tenemos stock. ¿Querés que te lo separemos?','Hacemos envíos a todo el país. Pasame tu código postal y te cotizo.','Atendemos de lunes a sábado. ¡Te esperamos!','Te paso el catálogo de la tienda: '+urPub()])[+el.dataset.i];const t=$('#ur-reply');if(t)t.value=q;};
 A.urChatSend=el=>{const c=UR().chat.find(x=>x.id===el.dataset.id);const t=val('ur-reply').trim();if(!t)return toast('Escribí un mensaje',1);c.msgs.push({from:'t',t:t.slice(0,500),ts:now()});save();toast('Respuesta registrada (simulado)');rerender();};
 A.urChatWa=el=>{const c=UR().chat.find(x=>x.id===el.dataset.id);const t=val('ur-reply').trim();window.open('https://wa.me/'+String(S.tenant.wa).replace(/\D/g,'')+(t?'?text='+encodeURIComponent(t):''),'_blank','noopener');};
 
@@ -21305,7 +21341,7 @@ window.VB_CAPA_PANTALLAS=(window.VB_CAPA_PANTALLAS||[]).concat(['probador','moda
  'ur_ruleta','ur_apps','ur_mkt','ur_chat','ur_igfb','ur_gshop','ur_gpt','ur_tiktok','ur_pin','ur_wa','ur_mktp','ur_fotos','ur_chk',
  'crm','personal','tareas','rrhh','portal','vales','fidplus','monedero','reparto','copiloto','legal','integ','impex','presup','mermas','menuadmin']);
 /* sin ropa no hay probador ni talleres de confección */
-if(!R.ropa){['probador','taller'].forEach(k=>{if(SCREENS[k])SCREENS[k].show=()=>false;});}
+if(!R.ropa){['probador','taller','diseno'].forEach(k=>{if(SCREENS[k])SCREENS[k].show=()=>false;});}
 
 /* ---------- 1 · datos de ejemplo ---------- */
 if(typeof kiniBase==='function'){const o=kiniBase;kiniBase=function(d){const r=o.apply(this,arguments);try{nlBase(d);}catch(e){console.warn('modaBase',e&&e.message);}return r;};}
@@ -21322,7 +21358,11 @@ function tiendaHTML(){if(TCACHE)return TCACHE;const T=typeof MODA_TIENDA==='obje
   +'<script>window.FXR='+q(JSON.stringify(fxr))+';'+q((window.MODA_TIENDA_CFG||{})[R.key]||T.cfg[R.key]||T.cfg.moda||'')+'<\/script>'
   +'<script>'+q(swap(T.js))+'<\/script><script>'+q(swap(T.frente))+'<\/script>'+(T.extra||[]).concat(window.MODA_TIENDA_EXTRA||[]).map(x=>'<script>'+q(swap(x))+'<\/script>').join('')+(T.extraCss||[]).concat(window.MODA_TIENDA_EXTRA_CSS||[]).map(x=>'<style>'+swap(x)+'</style>').join('');
  return TCACHE;}
-if(typeof buildPubDoc==='function'){const o=buildPubDoc;buildPubDoc=function(){const h=o.apply(this,arguments);try{const t=tiendaHTML();if(!t)return h;const i=h.lastIndexOf('</body>');return i>0?h.slice(0,i)+t+h.slice(i):h+t;}catch(e){console.warn('modaTienda',e&&e.message);return h;}};}
+if(typeof buildPubDoc==='function'){const o=buildPubDoc;buildPubDoc=function(){const h=o.apply(this,arguments);try{const t0=tiendaHTML();if(!t0)return h;
+  /* V27.85 · el menú base no se ve nunca: el documento arranca oculto y se muestra cuando la tienda del rubro ya se armó; píldora con el color de la tienda */
+  const t=t0+'<style>.vb2-rib{--vb2-acc:var(--k,#14302C);--vb2-ink:#fff}</style><script>(function(){var f=function(){setTimeout(function(){var s=document.getElementById("moda-pre");if(s)s.remove();},150);};if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();setTimeout(function(){var s=document.getElementById("moda-pre");if(s)s.remove();},2500);})();<\/script>';
+  let hh=h;const b0=hh.indexOf('<body');if(b0>=0){const b1=hh.indexOf('>',b0)+1;hh=hh.slice(0,b1)+'<style id="moda-pre">body>*{visibility:hidden!important}</style>'+hh.slice(b1);}
+  const i=hh.lastIndexOf('</body>');return i>0?hh.slice(0,i)+t+hh.slice(i):hh+t;}catch(e){console.warn('modaTienda',e&&e.message);return h;}};}
 
 /* ---------- 3 · barra lateral ---------- */
 const TL=R.talles||'Talles';
