@@ -1,6 +1,6 @@
 # Óptica Salta · Demo Sistema VB (óptica con probador virtual)
 
-Demo para ópticas sobre el **Sistema VB V27.49** (misma base y estética que Accesorios para Ellos y Bazar Salta). Archivo único `index.html` (HTML5/PWA, datos en el navegador).
+Demo para ópticas sobre el **Vincular Business 1.0** (misma base y estética que Accesorios para Ellos y Bazar Salta). Archivo único `index.html` (HTML5/PWA, datos en el navegador).
 
 - **Tienda online:** `#menu`
 - **Panel del equipo:** `#acceso` — ADMIN 1234 · Supervisor 1111 · Mostrador 0000 · **Técnico de laboratorio 5555** · Repartidor 3333
@@ -44,11 +44,11 @@ Todo dato es de ejemplo (precios, stock, pacientes, recetas). La medida de DP co
 
 Desarrollado por VINCULAR BUSINESS · (387) 4484132 · vincularbusiness@gmail.com
 
-## V27.64 · estética final de Vincular Business (06/12/2026)
+## Estética final de Vincular Business (06/12/2026)
 - Negro y naranja como el resto de las demos; Configuración por secciones con **Funciones** que se prenden y apagan. Plan VB Pro (sistema personalizado al rubro). No cambia ninguna función.
 - Se aplica con `python3 <AlmacenRAVE>/tools/demos/vb_final.py pro index.html` (idempotente).
 
-## V27.74 · listas nuevas, Vender con cantidad y acceso por el logo (19/12/2026)
+## Listas nuevas, Vender con cantidad y acceso por el logo (19/12/2026)
 - **Listas** con el diseño nuevo de Vincular Business: «Filtrar», «Columnas» y «Fecha» al lado del buscador, paginado abajo (filas por página), columnas que se ocultan y se recuerdan, iniciales del nombre y botón de WhatsApp.
 - **Vender:** se elige el artículo, el cursor pasa a la cantidad y con Enter vuelve a «Buscar». Con el lector de código suma 1 y sigue.
 - **Periféricos y ticket:** «¿Qué querés configurar?» baja hasta la sección elegida e interruptores con su forma (balanza).
